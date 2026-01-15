@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Subway Surfers Mod</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<script src="/js/auth.js"></script>
+<script>
+  requireLogin();
+</script>
+
+<a class="back" href="/">← Back</a>
+
+<div class="app-card">
+  <img src="/images/subway.png" class="app-icon">
+  <h2>Subway Surfers Mod</h2>
+  <p>Unlimited Coins, No Ads</p>
+  <a href="/files/subway.apk" class="download-btn">Download APK</a>
+</div>
+
+<h3>Screenshots</h3>
+<div class="screenshots">
+  <img src="/images/ss1.jpg">
+  <img src="/images/ss2.jpg">
+  <img src="/images/ss3.gif">
+</div>
+
+<script src="/js/glow.js"></script>
+</body>
+</html>

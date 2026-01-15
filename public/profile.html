@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile • ApkNyx</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="login-page">
+
+<script src="/js/auth.js"></script>
+<script>requireLogin();</script>
+
+<!-- BACK -->
+<a class="back" href="/">← Back</a>
+
+<!-- ================= PROFILE HEADER ================= -->
+<div class="profile-top">
+
+  <!-- PROFILE AVATAR -->
+  <div class="profile-avatar profile-click">
+    <span class="profile-ripple"></span>
+
+    <img src="/images/profile.png" class="profile-img" alt="Profile">
+    <img src="/images/king.png" class="admin-crown" alt="Admin">
+  </div>
+
+  <div class="profile-stats">
+    <div><b>12</b><span>Apps</span></div>
+    <div><b>133</b><span>Followers</span></div>
+    <div><b>57</b><span>Following</span></div>
+  </div>
+
+</div>
+
+<div class="profile-info">
+  <b>Prathvi</b><br>
+  ApkNyx Editor<br>
+  Premium Mod Apps
+</div>
+
+<div class="profile-actions">
+  <button>Edit Profile</button>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<!-- ================= TABS ================= -->
+<div class="profile-tabs">
+  <button class="tab active" onclick="showTab('published')">Published</button>
+  <button class="tab" onclick="showTab('draft')">Draft</button>
+  <button class="tab" onclick="showTab('scheduled')">Scheduled</button>
+</div>
+
+<!-- ================= TAB CONTENT ================= -->
+<div class="tab-content active" id="published">
+  <div class="app-grid">
+    <div class="app-tile">
+      <img src="/images/subway.png">
+      <span>Subway</span>
+    </div>
+    <div class="app-tile">
+      <img src="/images/instagram.png">
+      <span>Instagram</span>
+    </div>
+  </div>
+</div>
+
+<div class="tab-content" id="draft">
+  <div class="app-grid">
+    <div class="app-tile">
+      <img src="/images/freefire.png">
+      <span>Free Fire</span>
+    </div>
+  </div>
+</div>
+
+<div class="tab-content" id="scheduled">
+  <div class="app-grid">
+    <div class="app-tile">
+      <img src="/images/subway.png">
+      <span>Subway<br><small>⏰ 9:00 PM</small></span>
+    </div>
+  </div>
+</div>
+
+<script>
+function showTab(id){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  document.querySelectorAll('.tab-content').forEach(c=>c.classList.remove('active'));
+
+  document.querySelector(`[onclick="showTab('${id}')"]`).classList.add('active');
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+<script>
+/* 👑 ADMIN CHECK */
+const role = localStorage.getItem("apknyx_role");
+if (role !== "admin") {
+  const crown = document.querySelector(".admin-crown");
+  if (crown) crown.remove();
+}
+</script>
+
+<script>
+/* 💧 PRESS + RIPPLE ONLY (NO REDIRECT) */
+const avatar = document.querySelector(".profile-click");
+avatar.addEventListener("click", ()=>{
+  avatar.classList.add("ripple-active");
+  setTimeout(()=> avatar.classList.remove("ripple-active"), 600);
+});
+</script>
+
+</body>
+</html>

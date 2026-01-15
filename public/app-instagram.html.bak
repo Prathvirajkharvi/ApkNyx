@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Mod</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<script src="/js/auth.js"></script>
+<script>
+  requireLogin();
+</script>
+
+<a class="back" href="/">← Back</a>
+
+<div class="app-card">
+  <img src="/images/instagram.png" class="app-icon">
+  <h2>Instagram Mod</h2>
+  <p>Download Media, No Ads</p>
+  <a href="/files/instagram.apk" class="download-btn">Download APK</a>
+</div>
+
+<h3>Screenshots</h3>
+<div class="screenshots">
+  <img src="/images/insta1.jpg">
+  <img src="/images/insta2.jpg">
+  <img src="/images/insta3.jpg">
+</div>
+
+<script src="/js/glow.js"></script>
+</body>
+</html>

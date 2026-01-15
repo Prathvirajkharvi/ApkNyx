@@ -1,0 +1,20 @@
+{
+  "subway": {
+    "name": "Subway Surfers Mod",
+    "desc": "Unlimited Coins, No Ads",
+    "icon": "/public/images/subway.png",
+    "download": "/files/subway.apk"
+  },
+  "freefire": {
+    "name": "Free Fire Mod",
+    "desc": "Aim Assist, Anti-Ban",
+    "icon": "/public/images/freefire.png",
+    "download": "/files/freefire.apk"
+  },
+  "instagram": {
+    "name": "Instagram Mod",
+    "desc": "Download Media, No Ads",
+    "icon": "/public/images/instagram.png",
+    "download": "/files/instagram.apk"
+  }
+}

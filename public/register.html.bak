@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Register • ApkNyx</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="login-page">
+
+  <!-- BACKGROUND VIDEO -->
+  <video class="bg-video" autoplay muted loop playsinline>
+    <source src="/video/wave.mp4" type="video/mp4">
+  </video>
+
+  <!-- REGISTER WRAPPER -->
+  <div class="login-wrapper">
+    <div class="login-card">
+
+      <!-- LOGO -->
+      <img src="/images/logo.png" class="login-logo" alt="ApkNyx">
+
+      <!-- TITLE -->
+      <div class="neon-text">Create account</div>
+
+      <!-- FORM (HIDDEN INITIALLY) -->
+      <div id="regFields" class="reg-hidden">
+
+        <input
+          id="reg-user"
+          type="text"
+          placeholder="Username"
+        >
+
+        <input
+          id="reg-email"
+          type="email"
+          placeholder="Email address"
+        >
+
+        <input
+          id="reg-otp"
+          type="text"
+          placeholder="Enter OTP"
+        >
+
+        <input
+          id="reg-pass"
+          type="password"
+          placeholder="Password (min 6 characters)"
+        >
+
+      </div>
+
+      <!-- MAIN BUTTON -->
+      <button id="regMainBtn" onclick="openRegister()">
+        Register
+      </button>
+
+      <!-- BACK TO LOGIN -->
+      <div class="login-sub">
+        Already have an account?
+        <a href="/login">Login</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- REGISTER LOGIC -->
+  <script src="/js/register.js"></script>
+
+  <!-- UI CONTROL -->
+  <script>
+    function openRegister(){
+      const box = document.getElementById("regFields");
+      const btn = document.getElementById("regMainBtn");
+
+      box.classList.add("reg-show");
+
+      // second click = real register
+      btn.onclick = register;
+    }
+  </script>
+
+</body>
+</html>

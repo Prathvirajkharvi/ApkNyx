@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Fire Mod • ApkNyx</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- AUTH -->
+<script src="/js/auth.js"></script>
+<script>
+  requireLogin();
+</script>
+
+<a class="back" href="/">← Back</a>
+
+<!-- APP CARD -->
+<div class="app-card premium-app">
+
+  <img src="/images/freefire.png" class="app-icon big-icon">
+
+  <h1 class="app-title">Free Fire Mod</h1>
+  <p class="app-subtitle">Aim Assist • Anti-Ban • Smooth Gameplay</p>
+
+  <!-- VERSION INFO BOX (RESTORED ✅) -->
+  <div class="app-info">
+    <div>
+      <span class="info-label">Version</span>
+      <span class="info-value">v1.108.1</span>
+    </div>
+    <div>
+      <span class="info-label">Size</span>
+      <span class="info-value">62 MB</span>
+    </div>
+    <div>
+      <span class="info-label">Android</span>
+      <span class="info-value">7.0+</span>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <div class="feature-tags">
+    <span>🔥 Aim Assist</span>
+    <span>🛡 Anti-Ban</span>
+    <span>🎯 Headshot</span>
+    <span>⚡ No Recoil</span>
+  </div>
+
+  <!-- DOWNLOAD -->
+  <a href="/files/freefire.apk" class="download-btn big-btn">
+    Download APK
+ 
+   </a>
+<!-- APP INFO GRID -->
+<div class="app-info-grid">
+
+  <div class="info-card">
+    <span class="info-label">Version</span>
+    <span class="info-value">v3.28.1</span>
+  </div>
+
+  <div class="info-card">
+    <span class="info-label">Updated</span>
+    <span class="info-value">Jan 2026</span>
+  </div>
+
+  <div class="info-card">
+    <span class="info-label">Size</span>
+    <span class="info-value">140 MB</span>
+  </div>
+
+  <div class="info-card">
+    <span class="info-label">Android</span>
+    <span class="info-value">5.1+</span>
+  </div>
+
+  <div class="info-card">
+    <span class="info-label">Category</span>
+    <span class="info-value">Arcade</span>
+  </div>
+
+  <div class="info-card">
+    <span class="info-label">Price</span>
+    <span class="info-value free">Free</span>
+  </div>
+
+</div>
+
+<!-- SCREENSHOTS -->
+<h2 class="section-title">Screenshots</h2>
+
+<div class="screenshots">
+  <img src="/images/ff1.jpg">
+  <img src="/images/ff2.jpg">
+  <img src="/images/ff3.jpg">
+</div>
+
+<script src="/js/glow.js"></script>
+</body>
+</html>

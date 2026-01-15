@@ -1,0 +1,781 @@
+/* ================= RESET ================= */
+*{
+  box-sizing:border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,body{
+  width:100%;
+  overflow-x:hidden;
+}
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg,#06162f,#0b1f3f);
+  color:#fff;
+  animation:pageFade .6s ease;
+}
+
+/* ================= PAGE FADE ================= */
+@keyframes pageFade{
+  from{opacity:0; transform:translateY(12px);}
+  to{opacity:1; transform:none;}
+}
+
+/* ================= HEADER ================= */
+.header{
+  text-align:center;
+  padding:30px 16px 20px;
+  position:sticky;
+  top:0;
+  backdrop-filter: blur(8px);
+  background:rgba(6,22,47,.65);
+  z-index:20;
+}
+
+.site-logo{
+  display:block;
+  margin:0 auto 12px;
+  max-width:220px;
+}
+
+.header p{
+  margin:6px 0 16px;
+  opacity:.8;
+}
+
+/* ================= SEARCH ================= */
+.search{
+  display:flex;
+  justify-content:center;
+}
+
+.search input{
+  width:100%;
+  max-width:360px;
+  padding:15px 22px;
+  border-radius:40px;
+  border:none;
+  outline:none;
+  font-size:15px;
+  color:#eafff3;
+
+  background:rgba(14,42,79,.75);
+
+  /* 🟢 NORMAL GREEN GLOW */
+  box-shadow:
+    inset 0 0 0 1px rgba(0,255,150,.15),
+    0 0 20px rgba(0,255,150,.25);
+
+  transition:
+    box-shadow .18s ease,
+    background .18s ease;
+}
+
+/* 🟣 PURPLE CLICK / FOCUS GLOW */
+.search input:focus{
+  background:rgba(18,10,40,.9);
+
+  box-shadow:
+    inset 0 0 0 1px rgba(180,90,255,.45),
+    0 0 28px rgba(180,90,255,.85),
+    0 0 60px rgba(140,60,255,.55);
+}
+
+/* 🟣 PRESS FEEL (HOLD) */
+.search input:active{
+  box-shadow:
+    inset 0 0 0 1px rgba(200,120,255,.7),
+    0 0 22px rgba(180,90,255,1);
+}
+
+/* ================= HOME CARDS ================= */
+.home-card{
+  background:linear-gradient(160deg,#0f2a52,#0a1d3d);
+  border-radius:26px;
+  padding:26px 22px 30px;
+  margin:26px 16px;
+  text-align:center;
+
+  /* 🟢 NORMAL IDLE GLOW */
+  box-shadow:
+    0 0 22px rgba(0,255,150,.25);
+
+  transition:
+    transform .18s ease,
+    box-shadow .18s ease;
+}
+
+/* 🟢 HOVER (desktop feel) */
+.home-card:hover{
+  transform:translateY(-6px);
+  box-shadow:
+    0 0 38px rgba(0,255,150,.45);
+}
+
+/* 🔵 CLICK / PRESS (DIFFERENT COLOR GLOW) */
+.home-card:active{
+  transform:none;
+  box-shadow:
+    0 0 36px rgba(0,160,255,.85),
+    0 0 70px rgba(0,160,255,.45),
+    inset 0 0 18px rgba(0,160,255,.35);
+}
+
+/* ================= IMAGE ================= */
+.home-card img{
+  width:110px;
+  height:110px;
+  object-fit:contain;
+  margin:0 auto 16px;
+  border-radius:26px;
+  background:#081a33;
+  padding:10px;
+
+  /* 🟢 IMAGE IDLE GLOW */
+  filter:drop-shadow(0 0 12px rgba(0,255,150,.4));
+  transition:filter .18s ease;
+}
+
+/* 🔵 IMAGE PRESS GLOW */
+.home-card img:active{
+  filter:
+    drop-shadow(0 0 20px rgba(0,160,255,.9))
+    drop-shadow(0 0 42px rgba(0,160,255,.6));
+}
+
+/* ================= TEXT ================= */
+.home-card h2{
+  font-size:22px;
+  margin:6px 0;
+  font-weight:800;
+}
+
+.home-card p{
+  font-size:15px;
+  opacity:.85;
+  margin-bottom:18px;
+}
+/* ================= BUTTONS ================= */
+.view-btn,
+.download-btn{
+  display:inline-block;
+  background:linear-gradient(135deg,#2cff7f,#1fd16a);
+  color:#002b16;
+  padding:14px 32px;
+  border-radius:30px;
+  font-weight:700;
+  text-decoration:none;
+
+  /* normal glow */
+  box-shadow:
+    0 6px 0 #16a85a,
+    0 0 22px rgba(47,210,106,.6);
+
+  transition:
+    transform .12s ease,
+    box-shadow .12s ease,
+    filter .12s ease;
+}
+
+/* ✅ REAL BUTTON PRESS (ONLY BUTTON) */
+.view-btn:active,
+.download-btn:active{
+  transform:translateY(4px);        /* 👈 dabta hai */
+  box-shadow:
+    0 2px 0 #16a85a,
+    0 0 16px rgba(47,210,106,.9);
+  filter:brightness(.95);
+}
+/* ================= APP PAGE ================= */
+.back{
+  display:block;
+  margin:16px;
+  color:#6affb1;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.app-card{
+  margin:20px 16px;
+  padding:22px;
+  background:#0f2a52;
+  border-radius:22px;
+  text-align:center;
+  box-shadow:0 0 28px rgba(0,255,150,.22);
+}
+
+.app-icon{
+  width:96px;
+  height:96px;
+  border-radius:22px;
+  background:#081a33;
+}
+
+/* ================= LOGIN / REGISTER ================= */
+
+.login-page{
+  background: linear-gradient(180deg,#06162f,#0b1f3f);
+}
+
+.login-wrapper{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+
+.login-card{
+  width:100%;
+  max-width:420px;
+  background:linear-gradient(160deg,#0f2a52,#0a1d3d);
+  border-radius:28px;
+  padding:28px 22px 30px;
+  text-align:center;
+  box-shadow:
+    0 0 32px rgba(0,255,150,.35),
+    inset 0 0 0 1px rgba(0,255,150,.12);
+  position:relative;
+}
+
+/* 🚫 CARD PRESS DISABLED */
+.login-card:active{
+  transform:none !important;
+}
+
+.login-logo{
+  width:250px;
+  max-width:70%;
+  margin:10px auto 12px;
+  display:block;
+  animation:logoFloat 3s ease-in-out infinite;
+  filter: drop-shadow(0 0 25px rgba(0,255,150,.45));
+}
+
+@keyframes logoFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+}
+
+.neon-text{
+  color:#aaffea;
+  font-size:17px;
+  margin-bottom:20px;
+  text-shadow:
+    0 0 6px rgba(0,255,204,.6),
+    0 0 18px rgba(0,255,204,.45);
+}
+
+/* ================= INPUTS (REAL PRESS + GLOW) ================= */
+.login-card input{
+  width:100%;
+  padding:16px 20px;
+  border-radius:40px;
+  border:none;
+  outline:none;
+  margin-bottom:14px;
+  font-size:15px;
+  color:#eafff3;
+  background:rgba(8,26,51,.85);
+  box-shadow:inset 0 0 0 1px rgba(0,255,150,.25);
+  transition:background .15s ease, box-shadow .15s ease;
+}
+
+.login-card input:focus{
+  box-shadow:
+    inset 0 0 0 1px rgba(0,255,150,.55),
+    0 0 18px rgba(0,255,150,.55);
+}
+
+.login-card input:active{
+  background:rgba(6,20,40,.95);
+}
+
+/* ================= BUTTON (REAL PRESS) ================= */
+.login-card button{
+  width:100%;
+  padding:16px;
+  border-radius:40px;
+  border:none;
+  font-size:18px;
+  font-weight:800;
+  background:linear-gradient(135deg,#2cff7f,#1fd16a);
+  color:#002b16;
+  box-shadow:0 0 30px rgba(47,210,106,.75);
+  cursor:pointer;
+  transition:filter .12s ease, box-shadow .12s ease;
+}
+
+.login-card input{
+  transition:
+    transform .08s ease,
+    box-shadow .12s ease,
+    background .12s ease;
+}
+
+.login-card input:active{
+  transform:scale(0.985);
+  background:rgba(6,20,40,.95);
+  box-shadow:
+    inset 0 0 0 1px rgba(0,255,150,.5),
+    0 0 16px rgba(0,255,150,.45);
+}
+
+/* ================= VIDEOS ================= */
+.bg-video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:.25;
+  filter:blur(3px);
+  z-index:-1;
+}
+
+.show-video{
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  pointer-events:none;
+  z-index:15;
+  transition:opacity .6s ease;
+}
+
+.show-video.active{
+  opacity:1;
+}
+
+.screen-lock{
+  position:fixed;
+  inset:0;
+  display:none;
+  pointer-events:none;
+}
+
+/* ================= REGISTER REVEAL ================= */
+.reveal-field,
+.reg-hidden{
+  max-height:0;
+  opacity:0;
+  overflow:hidden;
+  transform:translateY(8px);
+  transition:
+    max-height .45s ease,
+    opacity .35s ease,
+    transform .35s ease;
+}
+
+.reveal-field.show,
+.reg-hidden.reg-show{
+  max-height:320px;
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ================= IMAGE PERF ================= */
+img{
+  content-visibility:auto;
+}
+
+/* ================= SCREENSHOTS FIX (HORIZONTAL ONLY) ================= */
+
+.screenshots{
+  display:flex;
+  flex-direction:row;
+  gap:14px;
+
+  overflow-x:auto;      /* ✅ horizontal scroll */
+  overflow-y:hidden;    /* ❌ no vertical drop */
+
+  padding:10px 16px 24px;
+
+  flex-wrap:nowrap;     /* 🔥 THIS IS THE KEY */
+  -webkit-overflow-scrolling:touch;
+}
+
+.screenshots img{
+  width:140px;
+  height:240px;
+  object-fit:cover;
+  border-radius:16px;
+
+  flex-shrink:0;        /* 🔥 prevents wrapping */
+}
+/* ================= PASSWORD EYE ICON ================= */
+
+.pass-wrap{
+  position:relative;
+}
+
+.pass-wrap img{
+  position:absolute;
+  right:14px;
+  top:40%;
+  transform:translateY(-50%);
+  width:16px;
+  height:16px;
+  cursor:pointer;
+  z-index:6;
+
+  /* BASE GLOW */
+  filter:
+    drop-shadow(0 0 6px rgba(0,255,170,.55))
+    drop-shadow(0 0 12px rgba(0,255,170,.35));
+
+  opacity:.85;
+
+  transition:
+    filter .18s ease,
+    transform .12s ease,
+    opacity .12s ease;
+}
+
+/* 👆 HOVER / TAP FEEDBACK */
+.pass-wrap img:hover{
+  opacity:1;
+}
+
+/* 👇 REAL PRESS EFFECT */
+.pass-wrap img:active{
+  transform:translateY(-50%) scale(0.82);
+  filter:
+    drop-shadow(0 0 14px rgba(0,255,170,1))
+    drop-shadow(0 0 28px rgba(0,255,170,.9));
+}
+
+/* ================= APP INFO CARDS ================= */
+
+.app-info-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  margin:22px 0 10px;
+}
+
+.info-card{
+  background:linear-gradient(160deg,#0b1f3f,#081a33);
+  border-radius:18px;
+  padding:14px 12px;
+  text-align:center;
+
+  box-shadow:
+    inset 0 0 0 1px rgba(0,255,150,.12),
+    0 0 18px rgba(0,255,150,.22);
+
+  transition:
+    transform .15s ease,
+    box-shadow .15s ease;
+}
+
+/* click press */
+.info-card:active{
+  transform:scale(.96);
+  box-shadow:
+    inset 0 0 0 1px rgba(140,80,255,.55),
+    0 0 26px rgba(140,80,255,.65);
+}
+
+.info-label{
+  display:block;
+  font-size:12px;
+  opacity:.7;
+  margin-bottom:4px;
+}
+
+.info-value{
+  font-size:16px;
+  font-weight:800;
+  color:#eafff3;
+}
+
+.info-value.free{
+  color:#6affb1;
+}
+
+
+/* ================= HEADER PROFILE ICON (FINAL SAFE) ================= */
+
+.header-profile-icon{
+  position:absolute;
+  top:14px;
+  right:14px;
+
+  width:44px;
+  height:44px;
+  border-radius:50%;
+
+  object-fit:cover;
+  display:block;
+
+  cursor:pointer;
+  z-index:30;
+
+  box-shadow:
+    0 0 6px rgba(180,90,255,.6),
+    0 0 14px rgba(160,60,255,.5),
+    0 0 26px rgba(140,40,255,.4);
+
+  animation:headerProfileNeon 3s ease-in-out infinite;
+
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+
+.header-profile-icon:active{
+  transform:scale(0.88);
+}
+
+@keyframes headerProfileNeon{
+  0%,100%{
+    box-shadow:
+      0 0 6px rgba(180,90,255,.6),
+      0 0 14px rgba(160,60,255,.5),
+      0 0 26px rgba(140,40,255,.4);
+  }
+  50%{
+    box-shadow:
+      0 0 10px rgba(200,120,255,.9),
+      0 0 22px rgba(180,90,255,.85),
+      0 0 40px rgba(160,60,255,.75);
+  }
+}
+
+/* =====================================================
+   PROFILE HEADER LAYOUT (SAFE & STABLE)
+===================================================== */
+
+.profile-top{
+  display:flex;
+  align-items:center;
+  gap:18px;
+  padding:20px;
+}
+
+/* ===== PROFILE AVATAR GLOW ===== */
+
+.profile-avatar{
+  position:relative;
+  width:90px;
+  height:90px;
+  min-width:90px;
+  min-height:90px;
+  border-radius:50%;
+  flex-shrink:0;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  background:#081a33;
+
+  /* 🔥 SOFT PURPLE GLOW */
+  box-shadow:
+    0 0 14px rgba(160,90,255,.75),
+    0 0 34px rgba(130,60,255,.65);
+}
+
+/* PROFILE IMAGE */
+.profile-img{
+  width:100%;
+  height:100%;
+  border-radius:50%;
+  object-fit:cover;
+  display:block;
+  position:relative;
+  z-index:2;
+}
+
+/* ===== ADMIN CROWN (GLOW + FIXED) ===== */
+
+.admin-crown{
+  position:absolute;
+  top:-41px;              /* 👈 perfect height */
+  left:50%;
+
+  width:100px;
+  height:100px;
+
+  transform:translateX(-50%);
+  object-fit:contain;
+
+  z-index:3;
+  pointer-events:none;
+
+  /* ✨ GOLD GLOW */
+  filter:
+    drop-shadow(0 4px 6px rgba(0,0,0,.55))
+    drop-shadow(0 0 10px rgba(255,190,80,.9))
+    drop-shadow(0 0 22px rgba(255,170,60,.7));
+}
+  animation:crownDrop .45s ease-out forwards;
+}
+
+@keyframes crownDrop{
+  from{
+    opacity:0;
+    transform:translateX(-50%) translateY(-12px) scale(.9);
+  }
+  to{
+    opacity:1;
+    transform:translateX(-50%) translateY(0) scale(1);
+  }
+}
+
+/* =====================================================
+   PROFILE RIPPLE (LAYOUT SAFE)
+===================================================== */
+
+.profile-click{
+  position:relative;
+}
+
+.profile-ripple{
+  position:absolute;
+  inset:-35px;
+  border-radius:50%;
+
+  background:radial-gradient(
+    circle,
+    rgba(160,120,255,.45) 0%,
+    rgba(120,80,255,.25) 40%,
+    transparent 72%
+  );
+
+  opacity:0;
+  transform:scale(.4);
+  z-index:1;
+  pointer-events:none;
+}
+
+.profile-click.ripple-active .profile-ripple{
+  animation:profileRipple .6s ease-out forwards;
+}
+
+@keyframes profileRipple{
+  from{
+    opacity:.9;
+    transform:scale(.35);
+  }
+  to{
+    opacity:0;
+    transform:scale(1.35);
+  }
+}
+
+/* =====================================================
+   PROFILE INFO + ACTIONS (UNCHANGED LOOK)
+===================================================== */
+
+.profile-info{
+  padding:0 20px 10px;
+  opacity:.9;
+}
+
+.profile-actions{
+  display:flex;
+  gap:12px;
+  padding:0 20px 16px;
+}
+
+.profile-actions button{
+  flex:1;
+  padding:10px;
+  border-radius:20px;
+  border:none;
+  font-weight:700;
+  background:#1fd16a;
+  color:#002b16;
+}
+
+/* ===== PROFILE STATS POSITION FIX ===== */
+
+.profile-stats{
+  display:flex;
+  gap:24px;
+  margin-left:14px;   /* 👉 thoda right side shift */
+}
+
+.profile-stats div{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  line-height:1.1;
+}
+
+.profile-stats b{
+  font-size:16px;
+  font-weight:800;
+  color:#fff;
+}
+
+.profile-stats span{
+  font-size:12px;
+  opacity:.7;
+}
+
+/* =====================================================
+   PROFILE TABS (RESTORED – STABLE)
+===================================================== */
+
+.profile-tabs{
+  display:flex;
+  margin-top:12px;
+  border-top:1px solid rgba(255,255,255,.1);
+}
+
+.profile-tabs .tab{
+  flex:1;
+  padding:14px 0;
+  background:none;
+  border:none;
+  color:#aaa;
+  font-weight:700;
+  text-align:center;
+}
+
+.profile-tabs .tab.active{
+  color:#6affb1;
+  border-bottom:2px solid #6affb1;
+}
+
+/* TAB CONTENT */
+.tab-content{
+  display:none;
+}
+
+.tab-content.active{
+  display:block;
+}
+
+/* =====================================================
+   APP GRID (SAFE)
+===================================================== */
+
+.app-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:8px;
+  padding:12px;
+}
+
+.app-tile{
+  background:#081a33;
+  border-radius:14px;
+  padding:6px;
+  text-align:center;
+}
+
+.app-tile img{
+  width:100%;
+  border-radius:10px;
+}
+
+.app-tile span{
+  font-size:12px;
+  opacity:.85;
+}

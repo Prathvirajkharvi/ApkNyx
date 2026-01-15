@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subway Surfers Mod</title>
+  <link rel="stylesheet" href="/public/css/style.css">
+</head>
+<body>
+
+  <a href="/public/index.html" style="margin:14px;display:inline-block;color:#2cff8f;">
+    ← Back
+  </a>
+
+  <div class="app-box">
+
+    <div class="app-head">
+      <img src="/public/images/subway.png">
+      <h1>Subway Surfers MOD APK</h1>
+    </div>
+
+    <div class="rating">⭐ 4.9 (685k votes)</div>
+
+    <a class="download" href="#">⬇ Download APK</a>
+
+    <div class="info-grid">
+      <div class="info"><span>Version</span><br>v3.28.1</div>
+      <div class="info"><span>Updated</span><br>Jan 2026</div>
+      <div class="info"><span>Size</span><br>71 MB</div>
+      <div class="info"><span>Android</span><br>5.1+</div>
+    </div>
+
+    <div class="screenshots">
+      <h3 style="margin-bottom:10px;">Screenshots</h3>
+      <div class="ss-row">
+        <img src="/public/images/ss1.jpg">
+        <img src="/public/images/ss2.jpg">
+        <img src="/public/images/ss3.jpg">
+      </div>
+    </div>
+
+  </div>
+
+  <script src="/public/js/main.js"></script>
+</body>
+</html>

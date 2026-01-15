@@ -1,0 +1,17 @@
+document.addEventListener("click",e=>{
+  const tap=document.createElement("span");
+  tap.className="tap";
+  tap.style.left=e.pageX+"px";
+  tap.style.top=e.pageY+"px";
+  document.body.appendChild(tap);
+  setTimeout(()=>tap.remove(),600);
+});
+const sg=document.createElement("div");
+sg.className="scrollGlow";
+document.body.appendChild(sg);
+
+window.addEventListener("scroll",()=>{
+  sg.style.opacity="1";
+  clearTimeout(window.sgT);
+  window.sgT=setTimeout(()=>sg.style.opacity=".2",200);
+});

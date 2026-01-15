@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Login • ApkNyx</title>
+<link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body class="login-page">
+
+<!-- AUTO REDIRECT IF LOGGED IN -->
+<script>
+  if (localStorage.getItem("apknyx_user")) {
+    window.location.replace("/");
+  }
+</script>
+
+<!-- BACKGROUND VIDEO -->
+<video class="bg-video" autoplay muted loop playsinline>
+  <source src="/video/wave.mp4" type="video/mp4">
+</video>
+
+<!-- PASSWORD SHOW VIDEO -->
+<video id="showVideo" class="show-video" muted playsinline>
+  <source src="/video/show.mp4" type="video/mp4">
+</video>
+
+<!-- CLICK LOCK -->
+<div class="screen-lock" id="lock"></div>
+
+<!-- LOGIN WRAPPER -->
+<div class="login-wrapper">
+
+  <div class="login-card">
+
+    <!-- PRESS ZONE (ONLY EMPTY AREA PRESSES CARD) -->
+    <div class="card-press-zone"></div>
+
+    <!-- REAL CONTENT -->
+    <div class="card-content">
+
+      <!-- LOGO -->
+      <img src="/images/logo.png" class="login-logo" alt="ApkNyx">
+
+      <!-- TITLE -->
+      <div class="neon-text">Login to continue</div>
+
+      <!-- USERNAME -->
+      <input id="user" type="text" placeholder="Username">
+
+      <!-- PASSWORD -->
+      <div class="pass-wrap">
+        <input id="pass" type="password" placeholder="Password">
+        <img src="/images/eye-close.png" id="eye" onclick="togglePass()">
+      </div>
+
+      <!-- LOGIN BUTTON -->
+      <button onclick="login()">Login</button>
+
+      <!-- REGISTER LINK -->
+      <div class="login-sub">
+        Don’t have an account?
+        <a href="/register">Register</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script>
+function openProfile(e){
+  e.preventDefault();
+  e.stopPropagation();
+
+  // user logged in?
+  if(localStorage.getItem("apknyx_user")){
+    window.location.href = "/profile";
+  }else{
+    // already on login → just shake / glow (optional)
+    console.log("User not logged in");
+  }
+}
+</script>
+
+<!-- SCRIPTS -->
+<script src="/js/auth.js"></script>
+<script src="/js/login.js"></script>
+<script src="/js/glow.js"></script>
+
+</body>
+</html>

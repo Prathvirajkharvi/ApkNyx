@@ -1,0 +1,40 @@
+const userInput = document.getElementById("user");
+const passInput = document.getElementById("pass");
+const eyeIcon   = document.getElementById("eye");
+const showVideo = document.getElementById("showVideo");
+const lock      = document.getElementById("lock");
+
+/* ===== PASSWORD TOGGLE (UI ONLY) ===== */
+window.togglePass = function () {
+  if (passInput.type === "password") {
+    passInput.type = "text";
+    eyeIcon.src = "/images/eye-open.png";
+    eyeIcon.classList.add("active");
+
+    lock.style.display = "block";
+    showVideo.classList.add("active");
+    showVideo.currentTime = 0;
+    showVideo.play();
+
+    setTimeout(hideShowVideo, 3000);
+  } else {
+    passInput.type = "password";
+    eyeIcon.src = "/images/eye-close.png";
+    eyeIcon.classList.remove("active");
+  }
+};
+
+function hideShowVideo() {
+  showVideo.classList.remove("active");
+  showVideo.pause();
+  lock.style.display = "none";
+}
+
+/* ===== LOGIN (CALL AUTH) ===== */
+window.login = function () {
+  if (typeof window.loginAuth === "function") {
+    window.loginAuth();
+  } else {
+    alert("Auth system error");
+  }
+};

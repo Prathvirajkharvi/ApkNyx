@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ApkNyx</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/public/css/style.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>ApkNyx</h1>
+  <p>Premium Mod APK Vault</p>
+  <input class="search" placeholder="Search apps...">
+</header>
+
+<section class="list">
+
+  <div class="card glow">
+    <img src="/public/images/subway.png">
+    <div class="info">
+      <h3>Subway Surfers Mod</h3>
+      <span>Unlimited Coins, No Ads</span>
+      <a href="/app" class="btn">View</a>
+    </div>
+  </div>
+
+  <div class="card glow">
+    <img src="/public/images/freefire.png">
+    <div class="info">
+      <h3>Free Fire Mod</h3>
+      <span>Aim Assist, Anti-Ban</span>
+      <a href="/app" class="btn">View</a>
+    </div>
+  </div>
+
+  <div class="card glow">
+    <img src="/public/images/instagram.png">
+    <div class="info">
+      <h3>Instagram Mod</h3>
+      <span>Download Media, No Ads</span>
+      <a href="/app" class="btn">View</a>
+    </div>
+  </div>
+
+</section>
+
+</body>
+</html>

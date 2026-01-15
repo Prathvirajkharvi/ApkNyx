@@ -1,0 +1,23 @@
+function register(){
+  const u = document.getElementById("reg-user").value.trim();
+  const p = document.getElementById("reg-pass").value.trim();
+
+  if(!u || !p){
+    alert("Fill all fields");
+    return;
+  }
+
+  let users = JSON.parse(localStorage.getItem("apknyx_users")) || [];
+
+  // check duplicate
+  if(users.find(x => x.username === u)){
+    alert("Username already exists");
+    return;
+  }
+
+  users.push({ username: u, password: p });
+  localStorage.setItem("apknyx_users", JSON.stringify(users));
+
+  alert("Register successful");
+  window.location.replace("/login");
+}
